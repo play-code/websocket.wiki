@@ -9,7 +9,7 @@ Server
 ------------------------------------------
 - My CenOS
 - nodejs for websocket server
-  - <socket.io>?
+  - <http://socket.io>?
 - maybe php(laravel) for web server
 
 
