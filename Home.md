@@ -1,1 +1,24 @@
+規劃
+==========================================
+
+Server
+------------------------------------------
+- My CenOS
+- nodejs for websocket server
+  - <socket.io>?
+- maybe php(laravel) for web server
+
+
+Client
+------------------------------------------
+nothing special, maybe __AngularJS__
+
+***
+
 Server安裝進度
+==========================================
+- [x] apache
+- [x] php
+- [x] laravel
+- [x] nodejs
+- [ ] nodejs websocket
